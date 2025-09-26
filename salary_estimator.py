@@ -7,7 +7,7 @@ RIPEC_C1_ANNUEL = 4800 # update 2025-06-24
 
 TPP_ANNUEL_CATEG_A = 389.00
 
-def calculer_salaire_net_avec_indemnite(echelon, corps='MCF', classe='normale', verbose=False, dSMIC=True, C1=RIPEC_C1_ANNUEL, C2=0, C3=0, mutuelle=15, autre=0):
+def calculer_salaire_net_avec_indemnite(echelon, corps='MCF', classe='normale', verbose=False, dSMIC=True, C1=0, C2=0, C3=0, mutuelle=15, autre=0):
     valeur_point = 4.92278
 
     # SMIC brut mensuel au 1er janvier 2025
