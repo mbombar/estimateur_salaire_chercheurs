@@ -18,7 +18,7 @@ who want to understand and simulate their payslip.
 git clone https://github.com/mbombar/french-academic-salary.git
 cd french-academic-salary
 
-# Run (example: MCF, normal class, echelon 3, with RIPEC C1 = 350€)
+# Run (example: MCF, normal class, echelon 3, with RIPEC C1 = 400€)
 ./salary_estimator.py --echelon 3 --corps MCF --classe normale --C1 400 --No2Smic --verbose
                 Description     Gains  Retenues
     Traitement brut mensuel 2899.52 €          
